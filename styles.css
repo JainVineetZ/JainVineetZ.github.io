@@ -1,19 +1,15 @@
-/* Strictly Dark Mode Only — Pure Obsidian Glass */
+/* Ultra-Translucent Obsidian Dark Glass — Strict Dark Mode Only */
 :root {
   color-scheme: dark;
-  --obsidian: #05070C;
-  --glass-bg: rgba(255, 255, 255, 0.05);
-  --glass-bg-elevated: rgba(255, 255, 255, 0.065);
-  --glass-border: rgba(255, 255, 255, 0.12);
+  --obsidian: #030508;
+  --glass-bg: rgba(255, 255, 255, 0.042);
+  --glass-bg-hover: rgba(255, 255, 255, 0.058);
+  --pill-bg: rgba(255, 255, 255, 0.07);
+  --pill-border: rgba(255, 255, 255, 0.12);
   --text-primary: #F8FAFC;
-  --text-secondary: rgba(226, 232, 240, 0.78);
-  --text-muted: rgba(148, 163, 184, 0.78);
-
-  /* Iridescent Gemini Hover Palette */
-  --g-blue: #4285F4;
-  --g-violet: #9B72CB;
-  --g-rose: #D96570;
-  --g-cyan: #38BDF8;
+  --text-secondary: rgba(226, 232, 240, 0.80);
+  --text-muted: #94A3B8;
+  --text-quiet: #64748B;
 }
 
 *, *::before, *::after {
@@ -37,24 +33,79 @@ body {
   overflow-x: hidden;
 }
 
-/* ── Subtle Abstract Deep Indigo/Slate Radial Mesh Backdrop (zero objects) ── */
-#mesh-bg {
+/* ── Layer 0: Deep Background Ambient Light Pools (opposite parallax drift) ── */
+#ambient-layer {
   position: fixed;
-  inset: 0;
+  inset: -32px;
   z-index: -2;
   pointer-events: none;
-  background-color: var(--obsidian);
-  background-image:
-    radial-gradient(ellipse 68% 54% at 18% 12%, rgba(49, 46, 129, 0.24) 0%, transparent 65%),
-    radial-gradient(ellipse 60% 48% at 84% 26%, rgba(30, 58, 138, 0.18) 0%, transparent 62%),
-    radial-gradient(ellipse 56% 52% at 52% 88%, rgba(51, 65, 85, 0.22) 0%, transparent 66%);
+  background: var(--obsidian);
+  will-change: transform;
+  transform: translate3d(0, 0, 0);
 }
 
-/* ── Smooth Cursor-Following Gemini Color Aura ── */
+.ambient-orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(96px);
+  pointer-events: none;
+}
+
+.orb-indigo {
+  width: 680px;
+  height: 540px;
+  top: -120px;
+  left: -80px;
+  background: radial-gradient(circle, rgba(30, 27, 75, 0.78) 0%, transparent 72%);
+  animation: driftA 20s ease-in-out infinite alternate;
+}
+
+.orb-violet {
+  width: 620px;
+  height: 520px;
+  top: 28%;
+  right: -110px;
+  background: radial-gradient(circle, rgba(46, 16, 101, 0.56) 0%, transparent 72%);
+  animation: driftB 24s ease-in-out infinite alternate;
+}
+
+.orb-cyan {
+  width: 580px;
+  height: 460px;
+  bottom: -100px;
+  left: 18%;
+  background: radial-gradient(circle, rgba(8, 47, 73, 0.68) 0%, transparent 72%);
+  animation: driftC 22s ease-in-out infinite alternate;
+}
+
+.orb-slate {
+  width: 540px;
+  height: 440px;
+  top: 52%;
+  left: 38%;
+  background: radial-gradient(circle, rgba(15, 23, 42, 0.85) 0%, transparent 70%);
+}
+
+@keyframes driftA {
+  0% { transform: translate(0, 0) scale(1); }
+  100% { transform: translate(42px, 28px) scale(1.06); }
+}
+
+@keyframes driftB {
+  0% { transform: translate(0, 0) scale(1); }
+  100% { transform: translate(-38px, -24px) scale(1.05); }
+}
+
+@keyframes driftC {
+  0% { transform: translate(0, 0) scale(1); }
+  100% { transform: translate(28px, -22px) scale(1.04); }
+}
+
+/* ── Gemini Color Aura Strictly Between Layer 0 & Layer 1 (z-index: -1) ── */
 #gemini-aura {
   position: fixed;
   inset: 0;
-  z-index: 1;
+  z-index: -1;
   pointer-events: none;
   overflow: hidden;
   mix-blend-mode: screen;
@@ -64,70 +115,86 @@ body {
   position: fixed;
   top: 0;
   left: 0;
-  width: 720px;
-  height: 720px;
-  margin-left: -360px;
-  margin-top: -360px;
+  width: 780px;
+  height: 780px;
+  margin-left: -390px;
+  margin-top: -390px;
   border-radius: 50%;
-  opacity: 0.34;
+  opacity: 0.44;
   will-change: transform;
-  transform: translate3d(50vw, 30vh, 0);
+  transform: translate3d(50vw, 32vh, 0);
   background:
-    radial-gradient(circle at 38% 38%, rgba(66, 133, 244, 0.90) 0%, transparent 48%),
-    radial-gradient(circle at 64% 38%, rgba(155, 114, 203, 0.86) 0%, transparent 50%),
-    radial-gradient(circle at 50% 66%, rgba(217, 101, 112, 0.78) 0%, transparent 46%),
-    radial-gradient(circle at 46% 50%, rgba(56, 189, 248, 0.72) 0%, transparent 58%);
-  filter: blur(52px);
+    radial-gradient(circle at 38% 36%, rgba(66, 133, 244, 0.94) 0%, transparent 48%),
+    radial-gradient(circle at 64% 38%, rgba(155, 114, 203, 0.90) 0%, transparent 50%),
+    radial-gradient(circle at 52% 66%, rgba(217, 101, 112, 0.82) 0%, transparent 46%),
+    radial-gradient(circle at 46% 52%, rgba(56, 189, 248, 0.78) 0%, transparent 58%);
+  filter: blur(56px);
 }
 
-/* ── Main Layout ── */
+/* ── Layer 1: Main Floating Content Wrapper ── */
 .page-shell {
   position: relative;
-  z-index: 2;
-  max-width: 900px;
+  z-index: 1;
+  max-width: 920px;
   margin: 0 auto;
-  padding: 56px 24px 68px;
+  padding: 54px 24px 72px;
   display: flex;
   flex-direction: column;
   gap: 20px;
 }
 
-/* ── Frosted Glass Surfaces + Iridescent Gemini Spotlight Border ── */
-.glass-card,
-.glass-pill {
+/* ── Mid Frosted Glass Cards (Directional Specular Rims + Deep Shadows) ── */
+.glass-card {
   --mx: 50%;
   --my: 50%;
   --spot-o: 0;
   position: relative;
   background: var(--glass-bg);
-  backdrop-filter: blur(20px) saturate(135%);
-  -webkit-backdrop-filter: blur(20px) saturate(135%);
-  border: 1px solid var(--glass-border);
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.10);
+  backdrop-filter: blur(28px) saturate(150%);
+  -webkit-backdrop-filter: blur(28px) saturate(150%);
+  border-radius: 22px;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+  border-left: 1px solid rgba(255, 255, 255, 0.14);
+  border-right: 1px solid rgba(255, 255, 255, 0.05);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.18),
+    0 24px 60px rgba(0, 0, 0, 0.65);
+  transition: transform 240ms cubic-bezier(0.22, 1, 0.36, 1), background-color 240ms ease;
   isolation: isolate;
 }
 
-.glass-card {
-  border-radius: 20px;
+.glass-card:hover {
+  transform: translateY(-2px);
+  background: var(--glass-bg-hover);
 }
 
-.glass-pill {
-  border-radius: 999px;
-  background: rgba(255, 255, 255, 0.045);
+/* Layer 2: Elevated Inner Pills / Tags */
+.elevated-pill {
+  --mx: 50%;
+  --my: 50%;
+  --spot-o: 0;
+  position: relative;
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  padding: 7px 14px;
+  padding: 6px 13px;
+  border-radius: 999px;
+  background: var(--pill-bg);
+  border: 1px solid var(--pill-border);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.14),
+    0 4px 12px rgba(0, 0, 0, 0.28);
   font-size: 12px;
   font-weight: 500;
   color: var(--text-secondary);
   text-decoration: none;
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  isolation: isolate;
 }
 
-/* Masked Iridescent Gemini Border Highlight */
+/* Razor-sharp Masked Iridescent Gemini Border Highlight */
 .glass-card::before,
-.glass-pill::before {
+.elevated-pill[data-spotlight]::before {
   content: "";
   position: absolute;
   inset: -1px;
@@ -139,9 +206,9 @@ body {
   background: radial-gradient(
     260px circle at var(--mx) var(--my),
     rgba(66, 133, 244, 0.96) 0%,
-    rgba(155, 114, 203, 0.90) 28%,
+    rgba(155, 114, 203, 0.90) 30%,
     rgba(217, 101, 112, 0.84) 56%,
-    rgba(56, 189, 248, 0.56) 74%,
+    rgba(56, 189, 248, 0.56) 76%,
     transparent 100%
   );
   -webkit-mask:
@@ -155,20 +222,20 @@ body {
   z-index: 3;
 }
 
-.glass-pill::before {
+.elevated-pill[data-spotlight]::before {
   background: radial-gradient(
-    115px circle at var(--mx) var(--my),
+    110px circle at var(--mx) var(--my),
     rgba(66, 133, 244, 0.96) 0%,
-    rgba(155, 114, 203, 0.88) 36%,
-    rgba(217, 101, 112, 0.80) 62%,
-    rgba(56, 189, 248, 0.50) 82%,
+    rgba(155, 114, 203, 0.88) 38%,
+    rgba(217, 101, 112, 0.80) 64%,
+    rgba(56, 189, 248, 0.48) 84%,
     transparent 100%
   );
 }
 
-/* Soft Inner Sheen Following Pointer */
+/* Soft Frosted Inner Sheen Following Pointer */
 .glass-card::after,
-.glass-pill::after {
+.elevated-pill[data-spotlight]::after {
   content: "";
   position: absolute;
   inset: 0;
@@ -177,17 +244,16 @@ body {
   opacity: var(--spot-o);
   transition: opacity 240ms ease;
   background: radial-gradient(
-    320px circle at var(--mx) var(--my),
-    rgba(255, 255, 255, 0.10) 0%,
-    rgba(66, 133, 244, 0.06) 30%,
-    rgba(155, 114, 203, 0.045) 54%,
-    rgba(217, 101, 112, 0.03) 72%,
-    transparent 100%
+    340px circle at var(--mx) var(--my),
+    rgba(255, 255, 255, 0.11) 0%,
+    rgba(66, 133, 244, 0.06) 32%,
+    rgba(155, 114, 203, 0.045) 56%,
+    transparent 76%
   );
   z-index: 0;
 }
 
-.glass-pill::after {
+.elevated-pill[data-spotlight]::after {
   background: radial-gradient(
     110px circle at var(--mx) var(--my),
     rgba(255, 255, 255, 0.12) 0%,
@@ -197,14 +263,46 @@ body {
 }
 
 .glass-card > *,
-.glass-pill > * {
+.elevated-pill > * {
   position: relative;
   z-index: 1;
 }
 
-/* ── Hero Glass Card (Pure Typographic) ── */
+/* ── Subtle Iridescent Gradient-Text Sweep on Hover ── */
+.sweep-text {
+  --sweep-base: #F8FAFC;
+  background-image: linear-gradient(
+    105deg,
+    var(--sweep-base) 0%,
+    var(--sweep-base) 34%,
+    #38BDF8 42%,
+    #9B72CB 50%,
+    #D96570 58%,
+    var(--sweep-base) 66%,
+    var(--sweep-base) 100%
+  );
+  background-size: 320% 100%;
+  background-position: 100% 0;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+  transition: background-position 760ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.eyebrow.sweep-text,
+.fork-note.sweep-text {
+  --sweep-base: #64748B;
+}
+
+.glass-card:hover .sweep-text,
+.sweep-text:hover {
+  background-position: 0% 0;
+}
+
+/* ── Hero Card ── */
 .hero-card {
-  padding: 36px 38px 32px;
+  padding: 36px 38px 30px;
 }
 
 .hero-top-row {
@@ -217,7 +315,6 @@ body {
 
 .live-pill {
   color: #E2E8F0;
-  font-weight: 500;
 }
 
 .status-dot {
@@ -225,34 +322,58 @@ body {
   height: 7px;
   border-radius: 50%;
   background: #38BDF8;
-  box-shadow: 0 0 10px rgba(56, 189, 248, 0.78);
-  flex-shrink: 0;
+  box-shadow: 0 0 12px rgba(56, 189, 248, 0.85);
+  animation: dotGlow 2.4s ease-in-out infinite;
+}
+
+@keyframes dotGlow {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.65; transform: scale(0.88); }
 }
 
 .hero-name {
   margin: 34px 0 0;
-  font-size: clamp(2.5rem, 6vw, 3.6rem);
+  font-size: clamp(2.6rem, 6vw, 3.6rem);
   line-height: 1.05;
   letter-spacing: -0.035em;
   font-weight: 700;
-  background: linear-gradient(180deg, #FFFFFF 0%, #CBD5E1 100%);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
+  color: #F8FAFC;
 }
 
-.hero-role {
-  margin: 12px 0 0;
-  font-size: clamp(0.96rem, 2vw, 1.08rem);
+/* Smooth Fade/Slide Role Cycler */
+.role-cycler {
+  position: relative;
+  height: 28px;
+  margin-top: 12px;
+  overflow: hidden;
+}
+
+.role-item {
+  position: absolute;
+  left: 0;
+  top: 0;
+  font-size: clamp(1rem, 2.1vw, 1.12rem);
   font-weight: 500;
-  color: var(--text-secondary);
   letter-spacing: -0.01em;
+  color: #38BDF8;
+  opacity: 0;
+  transform: translateY(10px);
+  transition: opacity 520ms cubic-bezier(0.22, 1, 0.36, 1), transform 520ms cubic-bezier(0.22, 1, 0.36, 1);
+  pointer-events: none;
+  white-space: nowrap;
 }
 
-.role-dot {
-  margin: 0 8px;
-  color: var(--g-cyan);
-  font-weight: 600;
+.role-item[data-role="1"] { color: #818CF8; }
+.role-item[data-role="2"] { color: #E2E8F0; }
+
+.role-item.is-active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.role-item.is-exit {
+  opacity: 0;
+  transform: translateY(-10px);
 }
 
 .hero-meta {
@@ -261,18 +382,26 @@ body {
   border-top: 1px solid rgba(255, 255, 255, 0.08);
   display: flex;
   align-items: center;
-  gap: 10px;
+  justify-content: space-between;
+  gap: 12px;
   flex-wrap: wrap;
   font-size: 13px;
   color: var(--text-muted);
 }
 
-.hero-meta .sep {
-  opacity: 0.4;
+.meta-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.sep {
+  opacity: 0.45;
 }
 
 .inline-link {
-  color: var(--g-cyan);
+  color: #38BDF8;
   text-decoration: none;
   font-weight: 500;
 }
@@ -287,197 +416,174 @@ body {
 }
 
 .eyebrow {
-  margin: 0 0 10px;
+  margin: 0;
   font-size: 10.5px;
-  font-weight: 700;
-  letter-spacing: 0.18em;
-  color: var(--g-cyan);
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  color: var(--text-quiet);
+  display: inline-block;
 }
 
-.about-card p {
-  margin: 0;
+.about-copy {
+  margin: 12px 0 0;
   font-size: 14.5px;
-  line-height: 1.66;
+  line-height: 1.65;
   color: var(--text-secondary);
 }
 
-.about-card strong {
+.about-copy strong {
   color: var(--text-primary);
   font-weight: 600;
 }
 
-/* ── Section Header ── */
+.highlight-note {
+  margin: 12px 0 0;
+  font-size: 12.6px;
+  line-height: 1.55;
+  color: var(--text-muted);
+}
+
+/* ── Popular Repositories 3x2 Glass Grid ── */
 .section-block {
-  margin-top: 6px;
+  margin-top: 8px;
 }
 
 .section-header {
   display: flex;
-  justify-content: center;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 0 6px;
   margin-bottom: 14px;
 }
 
-.section-label {
-  margin: 0;
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 0.2em;
+.section-action {
+  font-size: 12px;
   color: var(--text-muted);
 }
 
-/* ── Bento Project Grid ── */
-.bento-grid {
+.repo-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 18px;
+  gap: 16px;
 }
 
-.project-card {
+.repo-card {
+  padding: 22px 24px 20px;
   display: flex;
   flex-direction: column;
-  padding: 24px 26px;
   text-decoration: none;
   color: inherit;
-  transition: background-color 220ms ease;
+  border-radius: 20px;
 }
 
-.project-card:hover {
-  background: var(--glass-bg-elevated);
-}
-
-.project-card-wide {
-  grid-column: 1 / -1;
-}
-
-.card-top {
+.repo-top {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 12px;
-  margin-bottom: 18px;
 }
 
-.mini-pill {
-  font-size: 10.5px;
-  font-weight: 600;
-  color: var(--text-secondary);
-  padding: 4px 11px;
-  border-radius: 999px;
-  background: rgba(255, 255, 255, 0.05);
-  border: 1px solid rgba(255, 255, 255, 0.11);
-}
-
-.accent-pill {
-  color: var(--g-cyan);
-  border-color: rgba(56, 189, 248, 0.26);
-  background: rgba(56, 189, 248, 0.07);
-}
-
-.arrow {
-  font-size: 15px;
-  color: var(--text-muted);
-  transition: color 200ms ease;
-}
-
-.project-card:hover .arrow {
-  color: var(--text-primary);
-}
-
-.card-title {
+.repo-name {
   margin: 0;
-  font-size: 20px;
-  font-weight: 700;
+  font-size: 16px;
+  font-weight: 600;
   letter-spacing: -0.02em;
   color: var(--text-primary);
 }
 
-.card-desc {
-  margin: 8px 0 0;
-  font-size: 13.5px;
-  line-height: 1.56;
+.public-pill {
+  padding: 3px 10px;
+  font-size: 10.2px;
+  color: var(--text-muted);
+}
+
+.repo-desc {
+  margin: 11px 0 0;
+  font-size: 13px;
+  line-height: 1.5;
   color: var(--text-secondary);
 }
 
-.card-subdesc {
-  margin: 6px 0 0;
-  font-size: 12.2px;
-  color: var(--text-muted);
+.fork-note {
+  margin: 5px 0 0;
+  font-size: 11.4px;
+  color: var(--text-quiet);
+  display: inline-block;
+  align-self: flex-start;
 }
 
-.chip-row {
+.repo-footer {
   margin-top: auto;
-  padding-top: 20px;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 7px;
-}
-
-.glass-chip {
-  font-size: 11px;
-  font-weight: 500;
-  color: rgba(226, 232, 240, 0.86);
-  padding: 4px 11px;
-  border-radius: 999px;
-  background: rgba(255, 255, 255, 0.045);
-  border: 1px solid rgba(255, 255, 255, 0.10);
-}
-
-.wide-header {
+  padding-top: 18px;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 12px;
-  flex-wrap: wrap;
+  font-size: 11.6px;
+  color: var(--text-muted);
 }
 
-.wide-title-group {
+.lang-tag {
   display: inline-flex;
   align-items: center;
-  gap: 10px;
-  flex-wrap: wrap;
+  gap: 7px;
+  font-weight: 500;
 }
 
-.explore-pill {
-  padding: 6px 13px;
-  font-size: 11.5px;
-  font-weight: 600;
-  color: #E2E8F0;
+.lang-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--dot);
 }
 
-/* ── Tech Stack Card ── */
+.repo-arrow {
+  color: var(--text-quiet);
+  transition: transform 200ms ease, color 200ms ease;
+}
+
+.repo-card:hover .repo-arrow {
+  color: var(--text-primary);
+  transform: translate(2px, -2px);
+}
+
+/* ── Tech Stack Glass Panel (18px radius, #060911 translucent base) ── */
 .stack-card {
   padding: 26px 32px;
-  border-radius: 16px;
-  background: rgba(7, 9, 15, 0.72);
+  border-radius: 18px;
+  background: rgba(6, 9, 17, 0.54);
 }
 
-.stack-card .stack-eyebrow {
-  color: var(--text-muted);
-  margin-bottom: 16px;
-}
-
-.stack-groups {
-  margin-top: 2px;
+.stack-rows {
+  margin-top: 14px;
   display: flex;
   flex-direction: column;
 }
 
 .stack-row {
   display: grid;
-  grid-template-columns: 132px 1fr;
+  grid-template-columns: 152px 1fr;
   align-items: center;
   gap: 14px;
-  padding: 13px 0;
+  padding: 14px 0;
 }
 
 .stack-row + .stack-row {
-  border-top: 1px solid rgba(255, 255, 255, 0.055);
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
 }
 
-.stack-category {
+.stack-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
   font-size: 12px;
   font-weight: 500;
-  color: #64748B;
+  color: var(--text-muted);
+}
+
+.stack-label svg {
+  color: var(--text-quiet);
+  flex-shrink: 0;
 }
 
 .pill-group {
@@ -488,8 +594,8 @@ body {
 
 .stack-pill {
   padding: 6px 13px;
-  font-size: 12px;
-  color: rgba(241, 245, 249, 0.90);
+  font-size: 11.8px;
+  color: #E2E8F0;
 }
 
 /* ── Footer ── */
@@ -507,22 +613,22 @@ body {
   flex-wrap: wrap;
 }
 
-.footer-btn {
-  padding: 9px 22px;
-  font-size: 13px;
-  font-weight: 600;
+.footer-link {
+  padding: 9px 20px;
+  font-size: 12.8px;
+  font-weight: 500;
   color: var(--text-primary);
-  transition: background-color 200ms ease;
+  transition: transform 200ms ease, background-color 200ms ease;
 }
 
-.footer-btn:hover {
-  background: var(--glass-bg-elevated);
+.footer-link:hover {
+  transform: translateY(-2px);
 }
 
 /* ── Responsive ── */
 @media (max-width: 720px) {
   .page-shell {
-    padding: 32px 16px 52px;
+    padding: 30px 16px 52px;
   }
 
   .hero-card {
@@ -534,12 +640,12 @@ body {
     padding: 22px;
   }
 
-  .bento-grid {
+  .repo-grid {
     grid-template-columns: 1fr;
   }
 
   .stack-row {
     grid-template-columns: 1fr;
-    gap: 8px;
+    gap: 10px;
   }
 }

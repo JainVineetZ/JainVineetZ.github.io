@@ -4,8 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="color-scheme" content="dark" />
-  <meta name="theme-color" content="#05070C" />
-  <meta name="description" content="Vineet Jain — Integrated M.Tech in AI & ML, Full-Stack & Data Engineering." />
+  <meta name="theme-color" content="#030508" />
+  <meta name="description" content="Vineet Jain — Integrated M.Tech in AI & ML, Full-Stack & Mobile Systems, Data Engineering." />
   <title>Vineet Jain — AI &amp; ML · Full-Stack &amp; Data Engineering</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -13,185 +13,223 @@
   <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
-  <!-- Abstract Deep Indigo/Slate Radial Mesh Backdrop (zero objects) -->
-  <div id="mesh-bg" aria-hidden="true"></div>
+  <!-- Layer 0: Deep Background Ambient Light Pools with Opposite Parallax Drift -->
+  <div id="ambient-layer" aria-hidden="true">
+    <div class="ambient-orb orb-indigo"></div>
+    <div class="ambient-orb orb-violet"></div>
+    <div class="ambient-orb orb-cyan"></div>
+    <div class="ambient-orb orb-slate"></div>
+  </div>
 
-  <!-- Smooth Cursor-Following Gemini Color Aura -->
+  <!-- Between Layer 0 and Layer 1: Smooth Cursor-Following Gemini Color Aura -->
   <div id="gemini-aura" aria-hidden="true">
     <div id="gemini-aura-core"></div>
   </div>
 
-  <!-- Main Content -->
+  <!-- Layer 1: Main Floating Frosted Glass Content -->
   <main class="page-shell">
     <!-- Hero Glass Card (Pure Typographic, No Illustrations/Emblems) -->
     <section class="glass-card hero-card" data-spotlight aria-label="Introduction">
       <div class="hero-top-row">
-        <div class="glass-pill live-pill" data-spotlight>
+        <div class="elevated-pill live-pill" data-spotlight>
           <span class="status-dot" aria-hidden="true"></span>
           <span>Open to Opportunities &bull; 2027</span>
         </div>
-        <div class="glass-pill meta-pill" data-spotlight>
+        <div class="elevated-pill meta-pill" data-spotlight>
           <span>VIT Bhopal &bull; 8.37 CGPA</span>
         </div>
       </div>
 
-      <h1 class="hero-name">Vineet Jain</h1>
-      <p class="hero-role">
-        Integrated M.Tech in AI &amp; ML
-        <span class="role-dot" aria-hidden="true">&bull;</span>
-        Full-Stack &amp; Data Engineering
-      </p>
+      <h1 class="hero-name sweep-text">Vineet Jain</h1>
+
+      <!-- Smooth Fade/Slide Cycling Role Subtitle -->
+      <div class="role-cycler" aria-live="polite">
+        <span class="role-item is-active" data-role="0">Integrated M.Tech in AI &amp; ML</span>
+        <span class="role-item" data-role="1">Full-Stack &amp; Mobile Systems</span>
+        <span class="role-item" data-role="2">Data Engineering &bull; Python &amp; SQL</span>
+      </div>
 
       <div class="hero-meta">
-        <span>India</span>
-        <span class="sep">&middot;</span>
-        <span>Graduating 2027</span>
-        <span class="sep">&middot;</span>
-        <a class="inline-link" href="https://github.com/JainVineetZ" target="_blank" rel="noopener noreferrer">@JainVineetZ</a>
+        <div class="meta-group">
+          <span>India</span>
+          <span class="sep">&middot;</span>
+          <span>Graduating 2027</span>
+          <span class="sep">&middot;</span>
+          <a class="inline-link" href="https://github.com/JainVineetZ" target="_blank" rel="noopener noreferrer">@JainVineetZ</a>
+        </div>
+        <a class="inline-link" href="https://github.com/JainVineetZ/JainVineetZ" target="_blank" rel="noopener noreferrer">View Profile README &#8599;</a>
       </div>
     </section>
 
-    <!-- About Glass Card (Concise 2-line Summary) -->
-    <section class="glass-card about-card" data-spotlight aria-label="About">
-      <div class="eyebrow">ABOUT</div>
-      <p>
-        Integrated M.Tech (AI &amp; ML) student at <strong>VIT Bhopal University</strong> (<strong>8.37 CGPA</strong>, graduating 2027).<br />
+    <!-- About & Highlights Glass Card -->
+    <section class="glass-card about-card" data-spotlight aria-labelledby="about-heading">
+      <h2 id="about-heading" class="eyebrow sweep-text">ABOUT</h2>
+      <p class="about-copy">
+        Integrated M.Tech (AI &amp; ML) student at <strong>VIT Bhopal University</strong> (<strong>8.37 CGPA</strong>, graduating 2027).
         Building full-stack, mobile, and AI-driven products while preparing for <strong>Data Engineering</strong>.
+      </p>
+      <p class="highlight-note">
+        Featured highlight:
+        <a class="inline-link" href="https://github.com/JainVineetZ/inventory-billing-pwa" target="_blank" rel="noopener noreferrer">virat-kirana-biller</a>
+        &mdash; Mobile-first inventory &amp; billing PWA with QR scanning and thermal receipt printing.
       </p>
     </section>
 
-    <!-- Selected Work Bento Grid (3 Cards) -->
-    <section class="section-block" aria-labelledby="work-heading">
+    <!-- Popular Repositories 3x2 Glass Bento Grid -->
+    <section class="section-block" aria-labelledby="repos-heading">
       <div class="section-header">
-        <h2 id="work-heading" class="section-label">SELECTED WORK</h2>
+        <h2 id="repos-heading" class="eyebrow sweep-text">POPULAR REPOSITORIES</h2>
+        <a class="inline-link section-action" href="https://github.com/JainVineetZ?tab=repositories" target="_blank" rel="noopener noreferrer">All on GitHub &#8599;</a>
       </div>
 
-      <div class="bento-grid">
-        <!-- 1. Milk Mitra -->
-        <a class="glass-card project-card" data-spotlight
-           href="https://github.com/JainVineetZ/MilkMitra"
-           target="_blank" rel="noopener noreferrer">
-          <div class="card-top">
-            <span class="mini-pill">Web &bull; Android</span>
-            <span class="arrow" aria-hidden="true">&#8599;</span>
+      <div class="repo-grid">
+        <a class="glass-card repo-card" data-spotlight href="https://github.com/JainVineetZ/MilkMitra" target="_blank" rel="noopener noreferrer">
+          <div class="repo-top">
+            <h3 class="repo-name sweep-text">MilkMitra</h3>
+            <span class="elevated-pill public-pill">Public</span>
           </div>
-          <h3 class="card-title">Milk Mitra</h3>
-          <p class="card-desc">
-            Multi-role web &amp; Android dairy marketplace with bilingual Hindi / English support.
-          </p>
-          <div class="chip-row">
-            <span class="glass-chip">Next.js</span>
-            <span class="glass-chip">Expo</span>
-            <span class="glass-chip">Supabase</span>
-            <span class="glass-chip">React Three Fiber</span>
+          <p class="repo-desc">Multi-role dairy marketplace &amp; workflows.</p>
+          <div class="repo-footer">
+            <span class="lang-tag"><span class="lang-dot" style="--dot:#3178C6"></span>TypeScript</span>
+            <span class="repo-arrow" aria-hidden="true">&#8599;</span>
           </div>
         </a>
 
-        <!-- 2. virat-kirana-biller -->
-        <a class="glass-card project-card" data-spotlight
-           href="https://github.com/JainVineetZ/inventory-billing-pwa"
-           target="_blank" rel="noopener noreferrer">
-          <div class="card-top">
-            <span class="mini-pill">PWA</span>
-            <span class="arrow" aria-hidden="true">&#8599;</span>
+        <a class="glass-card repo-card" data-spotlight href="https://github.com/JainVineetZ/USB-Camera" target="_blank" rel="noopener noreferrer">
+          <div class="repo-top">
+            <h3 class="repo-name sweep-text">USB-Camera</h3>
+            <span class="elevated-pill public-pill">Public</span>
           </div>
-          <h3 class="card-title">virat-kirana-biller</h3>
-          <p class="card-desc">
-            Mobile-first inventory &amp; billing PWA with QR scanning and thermal receipt printing.
-          </p>
-          <div class="chip-row">
-            <span class="glass-chip">Supabase</span>
-            <span class="glass-chip">Vercel</span>
-            <span class="glass-chip">Google OAuth</span>
+          <p class="repo-desc">Android USB camera capture &amp; stream utility.</p>
+          <div class="repo-footer">
+            <span class="lang-tag"><span class="lang-dot" style="--dot:#A97BFF"></span>Kotlin</span>
+            <span class="repo-arrow" aria-hidden="true">&#8599;</span>
           </div>
         </a>
 
-        <!-- 3. ML & AI Systems -->
-        <a class="glass-card project-card project-card-wide" data-spotlight
-           href="https://github.com/JainVineetZ?tab=repositories"
-           target="_blank" rel="noopener noreferrer">
-          <div class="wide-header">
-            <div class="wide-title-group">
-              <h3 class="card-title">ML &amp; AI Systems</h3>
-              <span class="mini-pill accent-pill">Applied AI</span>
-            </div>
-            <span class="glass-pill explore-pill" data-spotlight>View repositories &#8599;</span>
+        <a class="glass-card repo-card" data-spotlight href="https://github.com/JainVineetZ/PRAGATI" target="_blank" rel="noopener noreferrer">
+          <div class="repo-top">
+            <h3 class="repo-name sweep-text">PRAGATI</h3>
+            <span class="elevated-pill public-pill">Public</span>
           </div>
-          <p class="card-desc">
-            ANN models for heart failure prediction and digit recognition, plus full-stack apps built with the Gemini API.
-          </p>
-          <p class="card-subdesc">
-            LungSight &middot; AutoSense &middot; MemoryCompanion &middot; ParkPulse &middot; StressSense-AI &middot; AI-EcommerceAnalytics
-          </p>
-          <div class="chip-row">
-            <span class="glass-chip">Python</span>
-            <span class="glass-chip">PyTorch</span>
-            <span class="glass-chip">TensorFlow</span>
-            <span class="glass-chip">ANN</span>
-            <span class="glass-chip">Gemini API</span>
-            <span class="glass-chip">SQL &amp; Analytics</span>
+          <p class="repo-desc">Web platform &amp; applied workflows.</p>
+          <div class="repo-footer">
+            <span class="lang-tag"><span class="lang-dot" style="--dot:#F1E05A"></span>JavaScript</span>
+            <span class="repo-arrow" aria-hidden="true">&#8599;</span>
+          </div>
+        </a>
+
+        <a class="glass-card repo-card" data-spotlight href="https://github.com/JainVineetZ/StressSense-AI" target="_blank" rel="noopener noreferrer">
+          <div class="repo-top">
+            <h3 class="repo-name sweep-text">StressSense-AI</h3>
+            <span class="elevated-pill public-pill">Public</span>
+          </div>
+          <p class="repo-desc">Made in collaboration.</p>
+          <p class="fork-note sweep-text">Forked from Annshikaa/StressSense-AI</p>
+          <div class="repo-footer">
+            <span class="lang-tag"><span class="lang-dot" style="--dot:#B07219"></span>Java</span>
+            <span class="repo-arrow" aria-hidden="true">&#8599;</span>
+          </div>
+        </a>
+
+        <a class="glass-card repo-card" data-spotlight href="https://github.com/JainVineetZ/MemoryCompanion" target="_blank" rel="noopener noreferrer">
+          <div class="repo-top">
+            <h3 class="repo-name sweep-text">MemoryCompanion</h3>
+            <span class="elevated-pill public-pill">Public</span>
+          </div>
+          <p class="repo-desc">In collaboration.</p>
+          <p class="fork-note sweep-text">Forked from Annshikaa/MemoryCompanion</p>
+          <div class="repo-footer">
+            <span class="lang-tag"><span class="lang-dot" style="--dot:#3178C6"></span>TypeScript</span>
+            <span class="repo-arrow" aria-hidden="true">&#8599;</span>
+          </div>
+        </a>
+
+        <a class="glass-card repo-card" data-spotlight href="https://github.com/JainVineetZ/ParkPulse" target="_blank" rel="noopener noreferrer">
+          <div class="repo-top">
+            <h3 class="repo-name sweep-text">ParkPulse</h3>
+            <span class="elevated-pill public-pill">Public</span>
+          </div>
+          <p class="repo-desc">Smart parking &amp; AI tooling.</p>
+          <p class="fork-note sweep-text">Forked from Annshikaa/ParkPulse</p>
+          <div class="repo-footer">
+            <span class="lang-tag"><span class="lang-dot" style="--dot:#3572A5"></span>Python</span>
+            <span class="repo-arrow" aria-hidden="true">&#8599;</span>
           </div>
         </a>
       </div>
     </section>
 
-    <!-- Tech Stack (Minimal Grouped Glass Pills) -->
+    <!-- Tech Stack Frosted Glass Panel -->
     <section class="glass-card stack-card" data-spotlight aria-labelledby="stack-heading">
-      <h2 id="stack-heading" class="eyebrow stack-eyebrow">STACK</h2>
+      <h2 id="stack-heading" class="eyebrow sweep-text">TECH STACK</h2>
 
-      <div class="stack-groups">
+      <div class="stack-rows">
         <div class="stack-row">
-          <span class="stack-category">Core</span>
+          <span class="stack-label">
+            <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 3.5 L1.5 8 L5 12.5 M11 3.5 L14.5 8 L11 12.5" />
+            </svg>
+            Core
+          </span>
           <div class="pill-group">
-            <span class="glass-pill stack-pill" data-spotlight>Python</span>
-            <span class="glass-pill stack-pill" data-spotlight>TypeScript</span>
-            <span class="glass-pill stack-pill" data-spotlight>JavaScript</span>
-            <span class="glass-pill stack-pill" data-spotlight>SQL</span>
-            <span class="glass-pill stack-pill" data-spotlight>Java</span>
-            <span class="glass-pill stack-pill" data-spotlight>Kotlin</span>
+            <span class="elevated-pill stack-pill" data-spotlight>Python</span>
+            <span class="elevated-pill stack-pill" data-spotlight>TypeScript</span>
+            <span class="elevated-pill stack-pill" data-spotlight>JavaScript</span>
+            <span class="elevated-pill stack-pill" data-spotlight>SQL</span>
+            <span class="elevated-pill stack-pill" data-spotlight>Java</span>
+            <span class="elevated-pill stack-pill" data-spotlight>Kotlin</span>
           </div>
         </div>
 
         <div class="stack-row">
-          <span class="stack-category">Systems &amp; Web</span>
+          <span class="stack-label">
+            <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="1.5" y="2.5" width="13" height="11" rx="2" />
+              <path d="M1.5 6 H14.5" />
+            </svg>
+            Systems &amp; Web
+          </span>
           <div class="pill-group">
-            <span class="glass-pill stack-pill" data-spotlight>Next.js</span>
-            <span class="glass-pill stack-pill" data-spotlight>React</span>
-            <span class="glass-pill stack-pill" data-spotlight>Expo</span>
-            <span class="glass-pill stack-pill" data-spotlight>Tailwind CSS</span>
-            <span class="glass-pill stack-pill" data-spotlight>Supabase</span>
-            <span class="glass-pill stack-pill" data-spotlight>FastAPI</span>
-            <span class="glass-pill stack-pill" data-spotlight>Vercel</span>
+            <span class="elevated-pill stack-pill" data-spotlight>Next.js</span>
+            <span class="elevated-pill stack-pill" data-spotlight>React</span>
+            <span class="elevated-pill stack-pill" data-spotlight>Expo</span>
+            <span class="elevated-pill stack-pill" data-spotlight>Tailwind CSS</span>
+            <span class="elevated-pill stack-pill" data-spotlight>Supabase</span>
+            <span class="elevated-pill stack-pill" data-spotlight>FastAPI</span>
+            <span class="elevated-pill stack-pill" data-spotlight>Vercel</span>
           </div>
         </div>
 
         <div class="stack-row">
-          <span class="stack-category">AI &amp; Data</span>
+          <span class="stack-label">
+            <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="8" width="2.8" height="5.5" rx="0.7" />
+              <rect x="6.6" y="5" width="2.8" height="8.5" rx="0.7" />
+              <rect x="11.2" y="2.5" width="2.8" height="11" rx="0.7" />
+            </svg>
+            AI &amp; Data
+          </span>
           <div class="pill-group">
-            <span class="glass-pill stack-pill" data-spotlight>PyTorch</span>
-            <span class="glass-pill stack-pill" data-spotlight>TensorFlow</span>
-            <span class="glass-pill stack-pill" data-spotlight>scikit-learn</span>
-            <span class="glass-pill stack-pill" data-spotlight>Pandas</span>
-            <span class="glass-pill stack-pill" data-spotlight>NumPy</span>
-            <span class="glass-pill stack-pill" data-spotlight>Power BI</span>
-            <span class="glass-pill stack-pill" data-spotlight>Gemini API</span>
+            <span class="elevated-pill stack-pill" data-spotlight>PyTorch</span>
+            <span class="elevated-pill stack-pill" data-spotlight>TensorFlow</span>
+            <span class="elevated-pill stack-pill" data-spotlight>scikit-learn</span>
+            <span class="elevated-pill stack-pill" data-spotlight>Pandas</span>
+            <span class="elevated-pill stack-pill" data-spotlight>NumPy</span>
+            <span class="elevated-pill stack-pill" data-spotlight>Power BI</span>
+            <span class="elevated-pill stack-pill" data-spotlight>Gemini API</span>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Minimal Footer Glass Links -->
+    <!-- Minimal Footer -->
     <footer class="footer-bar">
       <div class="footer-links">
-        <a class="glass-pill footer-btn" data-spotlight href="https://github.com/JainVineetZ" target="_blank" rel="noopener noreferrer">
-          GitHub
-        </a>
-        <a class="glass-pill footer-btn" data-spotlight href="https://linkedin.com/in/your-linkedin-handle" target="_blank" rel="noopener noreferrer">
-          LinkedIn
-        </a>
-        <a class="glass-pill footer-btn" data-spotlight href="mailto:your-email@example.com">
-          Email
-        </a>
+        <a class="elevated-pill footer-link" data-spotlight href="https://github.com/JainVineetZ" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a class="elevated-pill footer-link" data-spotlight href="https://linkedin.com/in/your-linkedin-handle" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a class="elevated-pill footer-link" data-spotlight href="mailto:your-email@example.com">Email</a>
+        <a class="elevated-pill footer-link" data-spotlight href="https://jainvineetz.github.io/">Portfolio</a>
       </div>
     </footer>
   </main>
