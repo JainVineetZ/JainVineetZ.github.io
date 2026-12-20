@@ -1,17 +1,15 @@
-/* Strict Obsidian Dark Mode Only — Zero Light Mode Styles */
+/* Strictly Dark Mode Only — Pure Obsidian Glass */
 :root {
   color-scheme: dark;
-  --obsidian: #04060A;
-  --glass-sheet: rgba(5, 8, 15, 0.42);
-  --glass-card-bg: rgba(12, 16, 26, 0.28);
-  --glass-card-border: rgba(255, 255, 255, 0.14);
-  --glass-pill-bg: rgba(12, 16, 26, 0.30);
-  --glass-chip-bg: rgba(255, 255, 255, 0.06);
+  --obsidian: #05070C;
+  --glass-bg: rgba(255, 255, 255, 0.05);
+  --glass-bg-elevated: rgba(255, 255, 255, 0.065);
+  --glass-border: rgba(255, 255, 255, 0.12);
   --text-primary: #F8FAFC;
-  --text-secondary: rgba(226, 232, 240, 0.80);
-  --text-muted: rgba(148, 163, 184, 0.82);
+  --text-secondary: rgba(226, 232, 240, 0.78);
+  --text-muted: rgba(148, 163, 184, 0.78);
 
-  /* Google Gemini Palette */
+  /* Iridescent Gemini Hover Palette */
   --g-blue: #4285F4;
   --g-violet: #9B72CB;
   --g-rose: #D96570;
@@ -28,7 +26,6 @@ html {
   font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Inter", "Segoe UI", Helvetica, Arial, sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  scroll-behavior: smooth;
 }
 
 body {
@@ -40,45 +37,20 @@ body {
   overflow-x: hidden;
 }
 
-/* ── Fixed Automotive Night Background (z-index: -2) ── */
-#car-bg {
+/* ── Subtle Abstract Deep Indigo/Slate Radial Mesh Backdrop (zero objects) ── */
+#mesh-bg {
   position: fixed;
   inset: 0;
   z-index: -2;
   pointer-events: none;
   background-color: var(--obsidian);
   background-image:
-    radial-gradient(ellipse 95% 75% at 50% 35%, rgba(4, 6, 10, 0.06) 0%, rgba(4, 6, 10, 0.56) 76%, rgba(4, 6, 10, 0.90) 100%),
-    linear-gradient(180deg, rgba(4, 6, 10, 0.42) 0%, rgba(4, 6, 10, 0.14) 48%, rgba(4, 6, 10, 0.70) 100%),
-    url("./assets/car-night-bg.jpg");
-  background-size: cover;
-  background-position: center 62%;
-  background-repeat: no-repeat;
-  transform: scale(1.02);
+    radial-gradient(ellipse 68% 54% at 18% 12%, rgba(49, 46, 129, 0.24) 0%, transparent 65%),
+    radial-gradient(ellipse 60% 48% at 84% 26%, rgba(30, 58, 138, 0.18) 0%, transparent 62%),
+    radial-gradient(ellipse 56% 52% at 52% 88%, rgba(51, 65, 85, 0.22) 0%, transparent 66%);
 }
 
-#rain-canvas {
-  position: fixed;
-  inset: 0;
-  z-index: -2;
-  width: 100vw;
-  height: 100vh;
-  pointer-events: none;
-  opacity: 0.78;
-}
-
-/* ── Global Translucent Frosted Glass Sheet (z-index: -1) ── */
-#global-glass-sheet {
-  position: fixed;
-  inset: 0;
-  z-index: -1;
-  pointer-events: none;
-  background: var(--glass-sheet);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
-}
-
-/* ── Layer 1: Global Following Gemini Aura (z-index: 1) ── */
+/* ── Smooth Cursor-Following Gemini Color Aura ── */
 #gemini-aura {
   position: fixed;
   inset: 0;
@@ -92,58 +64,56 @@ body {
   position: fixed;
   top: 0;
   left: 0;
-  width: 760px;
-  height: 760px;
-  margin-left: -380px;
-  margin-top: -380px;
+  width: 720px;
+  height: 720px;
+  margin-left: -360px;
+  margin-top: -360px;
   border-radius: 50%;
-  opacity: 0.38;
+  opacity: 0.34;
   will-change: transform;
-  transform: translate3d(50vw, 32vh, 0);
+  transform: translate3d(50vw, 30vh, 0);
   background:
-    radial-gradient(circle at 38% 38%, rgba(66, 133, 244, 0.92) 0%, rgba(66, 133, 244, 0.0) 48%),
-    radial-gradient(circle at 62% 36%, rgba(155, 114, 203, 0.88) 0%, rgba(155, 114, 203, 0.0) 50%),
-    radial-gradient(circle at 52% 66%, rgba(217, 101, 112, 0.82) 0%, rgba(217, 101, 112, 0.0) 46%),
-    radial-gradient(circle at 46% 52%, rgba(56, 189, 248, 0.78) 0%, rgba(56, 189, 248, 0.0) 58%);
-  filter: blur(34px);
+    radial-gradient(circle at 38% 38%, rgba(66, 133, 244, 0.90) 0%, transparent 48%),
+    radial-gradient(circle at 64% 38%, rgba(155, 114, 203, 0.86) 0%, transparent 50%),
+    radial-gradient(circle at 50% 66%, rgba(217, 101, 112, 0.78) 0%, transparent 46%),
+    radial-gradient(circle at 46% 50%, rgba(56, 189, 248, 0.72) 0%, transparent 58%);
+  filter: blur(52px);
 }
 
-/* ── Main Layout Wrapper (z-index: 2) ── */
+/* ── Main Layout ── */
 .page-shell {
   position: relative;
   z-index: 2;
-  max-width: 920px;
+  max-width: 900px;
   margin: 0 auto;
-  padding: 52px 24px 68px;
+  padding: 56px 24px 68px;
   display: flex;
   flex-direction: column;
   gap: 20px;
 }
 
-/* ── Ultra-Translucent Glass Cards + Per-Card Gemini Spotlight ── */
+/* ── Frosted Glass Surfaces + Iridescent Gemini Spotlight Border ── */
 .glass-card,
 .glass-pill {
   --mx: 50%;
   --my: 50%;
   --spot-o: 0;
   position: relative;
-  background: var(--glass-card-bg);
-  backdrop-filter: blur(18px) saturate(140%);
-  -webkit-backdrop-filter: blur(18px) saturate(140%);
-  border: 1px solid var(--glass-card-border);
-  box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.14),
-    0 20px 50px rgba(0, 0, 0, 0.36);
+  background: var(--glass-bg);
+  backdrop-filter: blur(20px) saturate(135%);
+  -webkit-backdrop-filter: blur(20px) saturate(135%);
+  border: 1px solid var(--glass-border);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.10);
   isolation: isolate;
 }
 
 .glass-card {
-  border-radius: 22px;
+  border-radius: 20px;
 }
 
 .glass-pill {
   border-radius: 999px;
-  background: var(--glass-pill-bg);
+  background: rgba(255, 255, 255, 0.045);
   display: inline-flex;
   align-items: center;
   gap: 8px;
@@ -152,26 +122,26 @@ body {
   font-weight: 500;
   color: var(--text-secondary);
   text-decoration: none;
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08);
 }
 
-/* Layer 3A: Razor-sharp masked Gemini border spotlight */
+/* Masked Iridescent Gemini Border Highlight */
 .glass-card::before,
 .glass-pill::before {
   content: "";
   position: absolute;
   inset: -1px;
   border-radius: inherit;
-  padding: 1.5px;
+  padding: 1.4px;
   pointer-events: none;
   opacity: var(--spot-o);
   transition: opacity 220ms ease;
   background: radial-gradient(
     260px circle at var(--mx) var(--my),
-    rgba(66, 133, 244, 0.98) 0%,
-    rgba(155, 114, 203, 0.92) 28%,
-    rgba(217, 101, 112, 0.85) 54%,
-    rgba(56, 189, 248, 0.55) 72%,
+    rgba(66, 133, 244, 0.96) 0%,
+    rgba(155, 114, 203, 0.90) 28%,
+    rgba(217, 101, 112, 0.84) 56%,
+    rgba(56, 189, 248, 0.56) 74%,
     transparent 100%
   );
   -webkit-mask:
@@ -185,19 +155,18 @@ body {
   z-index: 3;
 }
 
-/* Tighter radius for small pills */
 .glass-pill::before {
   background: radial-gradient(
     115px circle at var(--mx) var(--my),
-    rgba(66, 133, 244, 0.98) 0%,
-    rgba(155, 114, 203, 0.90) 34%,
-    rgba(217, 101, 112, 0.82) 60%,
-    rgba(56, 189, 248, 0.50) 80%,
+    rgba(66, 133, 244, 0.96) 0%,
+    rgba(155, 114, 203, 0.88) 36%,
+    rgba(217, 101, 112, 0.80) 62%,
+    rgba(56, 189, 248, 0.50) 82%,
     transparent 100%
   );
 }
 
-/* Layer 3B: Soft frosted inner light sheen following the pointer */
+/* Soft Inner Sheen Following Pointer */
 .glass-card::after,
 .glass-pill::after {
   content: "";
@@ -208,11 +177,11 @@ body {
   opacity: var(--spot-o);
   transition: opacity 240ms ease;
   background: radial-gradient(
-    340px circle at var(--mx) var(--my),
-    rgba(255, 255, 255, 0.13) 0%,
-    rgba(66, 133, 244, 0.08) 28%,
-    rgba(155, 114, 203, 0.06) 52%,
-    rgba(217, 101, 112, 0.04) 72%,
+    320px circle at var(--mx) var(--my),
+    rgba(255, 255, 255, 0.10) 0%,
+    rgba(66, 133, 244, 0.06) 30%,
+    rgba(155, 114, 203, 0.045) 54%,
+    rgba(217, 101, 112, 0.03) 72%,
     transparent 100%
   );
   z-index: 0;
@@ -220,9 +189,9 @@ body {
 
 .glass-pill::after {
   background: radial-gradient(
-    120px circle at var(--mx) var(--my),
-    rgba(255, 255, 255, 0.16) 0%,
-    rgba(56, 189, 248, 0.08) 48%,
+    110px circle at var(--mx) var(--my),
+    rgba(255, 255, 255, 0.12) 0%,
+    rgba(56, 189, 248, 0.06) 50%,
     transparent 100%
   );
 }
@@ -233,9 +202,9 @@ body {
   z-index: 1;
 }
 
-/* ── Hero Glass Card ── */
+/* ── Hero Glass Card (Pure Typographic) ── */
 .hero-card {
-  padding: 34px 36px 30px;
+  padding: 36px 38px 32px;
 }
 
 .hero-top-row {
@@ -247,59 +216,23 @@ body {
 }
 
 .live-pill {
-  color: #E0F2FE;
-  border-color: rgba(56, 189, 248, 0.28);
-  font-weight: 600;
-  letter-spacing: 0.01em;
+  color: #E2E8F0;
+  font-weight: 500;
 }
 
-.meta-pill {
-  color: var(--text-secondary);
-}
-
-/* Pulsing Gemini Gradient Dot */
-.gemini-live-dot {
-  width: 9px;
-  height: 9px;
+.status-dot {
+  width: 7px;
+  height: 7px;
   border-radius: 50%;
+  background: #38BDF8;
+  box-shadow: 0 0 10px rgba(56, 189, 248, 0.78);
   flex-shrink: 0;
-  background: conic-gradient(from 0deg, var(--g-blue), var(--g-violet), var(--g-rose), var(--g-cyan), var(--g-blue));
-  box-shadow: 0 0 12px rgba(66, 133, 244, 0.9), 0 0 22px rgba(155, 114, 203, 0.55);
-  position: relative;
-  animation: geminiSpin 3.6s linear infinite;
-}
-
-.gemini-live-dot::after {
-  content: "";
-  position: absolute;
-  inset: -4px;
-  border-radius: 50%;
-  border: 1.5px solid rgba(56, 189, 248, 0.72);
-  animation: dotPulse 2.4s cubic-bezier(0.4, 0, 0.2, 1) infinite;
-}
-
-@keyframes geminiSpin {
-  to { transform: rotate(360deg); }
-}
-
-@keyframes dotPulse {
-  0% { transform: scale(0.75); opacity: 0.85; }
-  75% { transform: scale(1.75); opacity: 0; }
-  100% { transform: scale(1.75); opacity: 0; }
-}
-
-.hero-main {
-  margin-top: 34px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 24px;
 }
 
 .hero-name {
-  margin: 0;
-  font-size: clamp(2.4rem, 6vw, 3.6rem);
-  line-height: 1.04;
+  margin: 34px 0 0;
+  font-size: clamp(2.5rem, 6vw, 3.6rem);
+  line-height: 1.05;
   letter-spacing: -0.035em;
   font-weight: 700;
   background: linear-gradient(180deg, #FFFFFF 0%, #CBD5E1 100%);
@@ -310,7 +243,7 @@ body {
 
 .hero-role {
   margin: 12px 0 0;
-  font-size: clamp(0.95rem, 2vw, 1.08rem);
+  font-size: clamp(0.96rem, 2vw, 1.08rem);
   font-weight: 500;
   color: var(--text-secondary);
   letter-spacing: -0.01em;
@@ -319,31 +252,13 @@ body {
 .role-dot {
   margin: 0 8px;
   color: var(--g-cyan);
-  font-weight: 700;
+  font-weight: 600;
 }
 
-.hero-emblem {
-  width: 96px;
-  height: 96px;
-  border-radius: 26px;
-  display: grid;
-  place-items: center;
-  flex-shrink: 0;
-  background: linear-gradient(135deg, rgba(66, 133, 244, 0.14), rgba(155, 114, 203, 0.10), rgba(217, 101, 112, 0.10));
-  border: 1px solid rgba(255, 255, 255, 0.15);
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.20), 0 12px 32px rgba(66, 133, 244, 0.16);
-  animation: emblemFloat 7s ease-in-out infinite alternate;
-}
-
-@keyframes emblemFloat {
-  0% { transform: translateY(0) rotate(-3deg); }
-  100% { transform: translateY(-7px) rotate(3deg); }
-}
-
-.hero-footer-line {
+.hero-meta {
   margin-top: 28px;
   padding-top: 18px;
-  border-top: 1px solid rgba(255, 255, 255, 0.09);
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
   display: flex;
   align-items: center;
   gap: 10px;
@@ -352,8 +267,8 @@ body {
   color: var(--text-muted);
 }
 
-.hero-footer-line .sep {
-  opacity: 0.45;
+.hero-meta .sep {
+  opacity: 0.4;
 }
 
 .inline-link {
@@ -369,102 +284,35 @@ body {
 /* ── About Card ── */
 .about-card {
   padding: 26px 32px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 28px;
 }
 
 .eyebrow {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  margin-bottom: 10px;
+  margin: 0 0 10px;
   font-size: 10.5px;
   font-weight: 700;
   letter-spacing: 0.18em;
   color: var(--g-cyan);
 }
 
-.eyebrow-title {
-  margin: 0;
-  font-size: 10.5px;
-  font-weight: 700;
-  letter-spacing: 0.18em;
-  color: var(--g-violet);
-}
-
-.eyebrow-dot {
-  width: 6px;
-  height: 6px;
-  border-radius: 50%;
-  background: var(--g-cyan);
-  box-shadow: 0 0 10px var(--g-cyan);
-}
-
-.eyebrow-dot-violet {
-  background: var(--g-violet);
-  box-shadow: 0 0 10px var(--g-violet);
-}
-
-.about-copy p {
+.about-card p {
   margin: 0;
   font-size: 14.5px;
-  line-height: 1.62;
+  line-height: 1.66;
   color: var(--text-secondary);
-  max-width: 560px;
 }
 
-.about-copy strong {
+.about-card strong {
   color: var(--text-primary);
   font-weight: 600;
-}
-
-.about-metrics {
-  display: flex;
-  align-items: center;
-  gap: 26px;
-  padding-left: 26px;
-  border-left: 1px solid rgba(255, 255, 255, 0.09);
-  flex-shrink: 0;
-}
-
-.metric {
-  display: flex;
-  flex-direction: column;
-  gap: 3px;
-}
-
-.metric-value {
-  font-size: 23px;
-  font-weight: 700;
-  letter-spacing: -0.02em;
-  color: var(--text-primary);
-}
-
-.metric-value.accent-cyan {
-  color: var(--g-cyan);
-}
-
-.metric-value.accent-violet {
-  color: var(--g-violet);
-}
-
-.metric-label {
-  font-size: 9.5px;
-  font-weight: 600;
-  letter-spacing: 0.12em;
-  color: var(--text-muted);
 }
 
 /* ── Section Header ── */
 .section-block {
-  margin-top: 8px;
+  margin-top: 6px;
 }
 
 .section-header {
   display: flex;
-  align-items: center;
   justify-content: center;
   margin-bottom: 14px;
 }
@@ -490,11 +338,11 @@ body {
   padding: 24px 26px;
   text-decoration: none;
   color: inherit;
-  transition: transform 260ms cubic-bezier(0.22, 1, 0.36, 1), border-color 260ms ease;
+  transition: background-color 220ms ease;
 }
 
 .project-card:hover {
-  transform: translateY(-3px);
+  background: var(--glass-bg-elevated);
 }
 
 .project-card-wide {
@@ -506,68 +354,33 @@ body {
   align-items: center;
   justify-content: space-between;
   gap: 12px;
-  margin-bottom: 20px;
-}
-
-.card-top-right {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-}
-
-.icon-tile {
-  width: 42px;
-  height: 42px;
-  border-radius: 13px;
-  display: grid;
-  place-items: center;
-  flex-shrink: 0;
-  border: 1px solid rgba(255, 255, 255, 0.18);
-}
-
-.icon-cyan {
-  color: var(--g-cyan);
-  background: rgba(56, 189, 248, 0.13);
-  border-color: rgba(56, 189, 248, 0.30);
-}
-
-.icon-violet {
-  color: var(--g-violet);
-  background: rgba(155, 114, 203, 0.14);
-  border-color: rgba(155, 114, 203, 0.32);
-}
-
-.icon-gemini {
-  color: #E0F2FE;
-  background: linear-gradient(135deg, rgba(66, 133, 244, 0.22), rgba(155, 114, 203, 0.20), rgba(217, 101, 112, 0.18));
-  border-color: rgba(155, 114, 203, 0.36);
+  margin-bottom: 18px;
 }
 
 .mini-pill {
   font-size: 10.5px;
   font-weight: 600;
   color: var(--text-secondary);
-  padding: 5px 11px;
+  padding: 4px 11px;
   border-radius: 999px;
-  background: rgba(255, 255, 255, 0.06);
-  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.11);
 }
 
 .accent-pill {
   color: var(--g-cyan);
-  border-color: rgba(56, 189, 248, 0.28);
-  background: rgba(56, 189, 248, 0.09);
+  border-color: rgba(56, 189, 248, 0.26);
+  background: rgba(56, 189, 248, 0.07);
 }
 
 .arrow {
   font-size: 15px;
   color: var(--text-muted);
-  transition: transform 220ms ease, color 220ms ease;
+  transition: color 200ms ease;
 }
 
 .project-card:hover .arrow {
   color: var(--text-primary);
-  transform: translate(2px, -2px);
 }
 
 .card-title {
@@ -605,19 +418,8 @@ body {
   color: rgba(226, 232, 240, 0.86);
   padding: 4px 11px;
   border-radius: 999px;
-  background: var(--glass-chip-bg);
-  border: 1px solid rgba(255, 255, 255, 0.11);
-}
-
-.wide-inner {
-  display: flex;
-  align-items: flex-start;
-  gap: 18px;
-}
-
-.wide-body {
-  flex: 1;
-  min-width: 0;
+  background: rgba(255, 255, 255, 0.045);
+  border: 1px solid rgba(255, 255, 255, 0.10);
 }
 
 .wide-header {
@@ -639,33 +441,43 @@ body {
   padding: 6px 13px;
   font-size: 11.5px;
   font-weight: 600;
-  color: #E0F2FE;
-  border-color: rgba(56, 189, 248, 0.28);
+  color: #E2E8F0;
 }
 
-/* ── Tech Stack Glass Card ── */
+/* ── Tech Stack Card ── */
 .stack-card {
   padding: 26px 32px;
+  border-radius: 16px;
+  background: rgba(7, 9, 15, 0.72);
+}
+
+.stack-card .stack-eyebrow {
+  color: var(--text-muted);
+  margin-bottom: 16px;
 }
 
 .stack-groups {
-  margin-top: 10px;
+  margin-top: 2px;
   display: flex;
   flex-direction: column;
-  gap: 14px;
 }
 
 .stack-row {
   display: grid;
-  grid-template-columns: 142px 1fr;
+  grid-template-columns: 132px 1fr;
   align-items: center;
   gap: 14px;
+  padding: 13px 0;
+}
+
+.stack-row + .stack-row {
+  border-top: 1px solid rgba(255, 255, 255, 0.055);
 }
 
 .stack-category {
   font-size: 12px;
-  font-weight: 600;
-  color: var(--text-muted);
+  font-weight: 500;
+  color: #64748B;
 }
 
 .pill-group {
@@ -682,11 +494,9 @@ body {
 
 /* ── Footer ── */
 .footer-bar {
-  margin-top: 14px;
+  margin-top: 12px;
   display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 16px;
+  justify-content: center;
 }
 
 .footer-links {
@@ -698,98 +508,34 @@ body {
 }
 
 .footer-btn {
-  padding: 10px 20px;
+  padding: 9px 22px;
   font-size: 13px;
   font-weight: 600;
   color: var(--text-primary);
-  transition: transform 200ms ease;
+  transition: background-color 200ms ease;
 }
 
 .footer-btn:hover {
-  transform: translateY(-2px);
-}
-
-.footer-note {
-  margin: 0;
-  font-size: 12px;
-  color: var(--text-muted);
-  letter-spacing: 0.01em;
-}
-
-/* ── Layer 2: Live Gemini Sparkle Trail (z-index: 50) ── */
-#sparkle-layer {
-  position: fixed;
-  inset: 0;
-  z-index: 50;
-  pointer-events: none;
-  overflow: hidden;
-}
-
-.gemini-sparkle {
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: var(--s-size, 14px);
-  height: var(--s-size, 14px);
-  pointer-events: none;
-  will-change: transform, opacity;
-  filter: drop-shadow(0 0 8px var(--s-glow, rgba(66, 133, 244, 0.9)));
-  animation: sparkleLife 650ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
-}
-
-@keyframes sparkleLife {
-  0% {
-    opacity: 0.9;
-    transform: translate(-50%, -50%) scale(0.5) rotate(0deg);
-  }
-  20% {
-    opacity: 1;
-    transform: translate(-50%, -50%) scale(1.25) rotate(18deg);
-  }
-  100% {
-    opacity: 0;
-    transform: translate(calc(-50% + var(--dx, 0px)), calc(-50% + var(--dy, -14px))) scale(0.42) rotate(52deg);
-  }
+  background: var(--glass-bg-elevated);
 }
 
 /* ── Responsive ── */
-@media (max-width: 760px) {
+@media (max-width: 720px) {
   .page-shell {
-    padding: 28px 16px 48px;
+    padding: 32px 16px 52px;
   }
 
   .hero-card {
-    padding: 24px 22px;
+    padding: 26px 22px;
   }
 
-  .hero-emblem {
-    display: none;
-  }
-
-  .about-card {
-    flex-direction: column;
-    align-items: flex-start;
+  .about-card,
+  .stack-card {
     padding: 22px;
-  }
-
-  .about-metrics {
-    width: 100%;
-    padding-left: 0;
-    padding-top: 16px;
-    border-left: none;
-    border-top: 1px solid rgba(255, 255, 255, 0.09);
   }
 
   .bento-grid {
     grid-template-columns: 1fr;
-  }
-
-  .wide-inner {
-    flex-direction: column;
-  }
-
-  .stack-card {
-    padding: 22px;
   }
 
   .stack-row {
