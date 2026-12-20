@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="dark" />
+  <meta name="theme-color" content="#04060A" />
+  <meta name="description" content="Vineet Jain — Integrated M.Tech in AI & ML, Full-Stack & Data Engineering. Interactive nocturnal glassmorphism portfolio." />
+  <title>Vineet Jain — AI &amp; ML · Full-Stack &amp; Data Engineering</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Fixed Automotive Night Backdrop Layer (z-index: -2) -->
+  <div id="car-bg" aria-hidden="true"></div>
+  <canvas id="rain-canvas" aria-hidden="true"></canvas>
+
+  <!-- Global Ultra-Translucent Frosted Glass Sheet (z-index: -1) -->
+  <div id="global-glass-sheet" aria-hidden="true"></div>
+
+  <!-- Layer 1: Global Following Gemini Aura (z-index: 1) -->
+  <div id="gemini-aura" aria-hidden="true">
+    <div id="gemini-aura-core"></div>
+  </div>
+
+  <!-- Main Portfolio Content (z-index: 2) -->
+  <main class="page-shell">
+    <!-- Hero Glass Card -->
+    <section class="glass-card hero-card" data-spotlight aria-label="Introduction">
+      <div class="hero-top-row">
+        <div class="glass-pill live-pill" data-spotlight>
+          <span class="gemini-live-dot" aria-hidden="true"></span>
+          <span>Open to Opportunities &bull; 2027</span>
+        </div>
+        <div class="glass-pill meta-pill" data-spotlight>
+          <span>VIT Bhopal &bull; 8.37 CGPA</span>
+        </div>
+      </div>
+
+      <div class="hero-main">
+        <div class="hero-copy">
+          <h1 class="hero-name">Vineet Jain</h1>
+          <p class="hero-role">
+            Integrated M.Tech in AI &amp; ML
+            <span class="role-dot" aria-hidden="true">&bull;</span>
+            Full-Stack &amp; Data Engineering
+          </p>
+        </div>
+
+        <div class="hero-emblem" aria-hidden="true">
+          <svg viewBox="0 0 64 64" width="54" height="54" fill="none">
+            <defs>
+              <linearGradient id="gemini-star-grad" x1="6" y1="6" x2="58" y2="58" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#38BDF8" />
+                <stop offset="35%" stop-color="#4285F4" />
+                <stop offset="70%" stop-color="#9B72CB" />
+                <stop offset="100%" stop-color="#D96570" />
+              </linearGradient>
+            </defs>
+            <path d="M32 6 C32 21 43 32 58 32 C43 32 32 43 32 58 C32 43 21 32 6 32 C21 32 32 21 32 6 Z"
+                  fill="url(#gemini-star-grad)" fill-opacity="0.88" />
+            <circle cx="32" cy="32" r="4" fill="#FFFFFF" fill-opacity="0.9" />
+          </svg>
+        </div>
+      </div>
+
+      <div class="hero-footer-line">
+        <span>India</span>
+        <span class="sep">&middot;</span>
+        <span>Graduating 2027</span>
+        <span class="sep">&middot;</span>
+        <a class="inline-link" href="https://github.com/JainVineetZ" target="_blank" rel="noopener noreferrer">@JainVineetZ</a>
+      </div>
+    </section>
+
+    <!-- About Glass Card -->
+    <section class="glass-card about-card" data-spotlight aria-label="About Vineet Jain">
+      <div class="about-copy">
+        <div class="eyebrow">
+          <span class="eyebrow-dot" aria-hidden="true"></span>
+          <span>ABOUT</span>
+        </div>
+        <p>
+          Integrated M.Tech (AI &amp; ML) student at <strong>VIT Bhopal University</strong>
+          (<strong>8.37 CGPA</strong>, graduating 2027), building full-stack, mobile, and
+          AI-driven apps while preparing for <strong>Data Engineering</strong>.
+        </p>
+      </div>
+
+      <div class="about-metrics" aria-label="Key highlights">
+        <div class="metric">
+          <span class="metric-value">8.37</span>
+          <span class="metric-label">CGPA</span>
+        </div>
+        <div class="metric">
+          <span class="metric-value accent-cyan">2027</span>
+          <span class="metric-label">CLASS OF</span>
+        </div>
+        <div class="metric">
+          <span class="metric-value accent-violet">11</span>
+          <span class="metric-label">REPOS</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Selected Work Bento Grid -->
+    <section class="section-block" aria-labelledby="work-heading">
+      <div class="section-header">
+        <h2 id="work-heading" class="section-label">SELECTED WORK</h2>
+      </div>
+
+      <div class="bento-grid">
+        <!-- Project 1: Milk Mitra -->
+        <a class="glass-card project-card" data-spotlight
+           href="https://github.com/JainVineetZ/MilkMitra"
+           target="_blank" rel="noopener noreferrer">
+          <div class="card-top">
+            <div class="icon-tile icon-cyan" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round">
+                <path d="M12 2.8 C12 2.8 5.5 10.2 5.5 14.8 A6.5 6.5 0 0 0 18.5 14.8 C18.5 10.2 12 2.8 12 2.8 Z" />
+                <path d="M9.3 15.2 A3 3 0 0 0 12 18" stroke-linecap="round" />
+              </svg>
+            </div>
+            <div class="card-top-right">
+              <span class="mini-pill">Web &bull; Android</span>
+              <span class="arrow" aria-hidden="true">&#8599;</span>
+            </div>
+          </div>
+
+          <h3 class="card-title">Milk Mitra</h3>
+          <p class="card-desc">
+            Multi-role web &amp; Android dairy marketplace with bilingual Hindi / English support and 3D storefront.
+          </p>
+
+          <div class="chip-row">
+            <span class="glass-chip">Next.js</span>
+            <span class="glass-chip">Expo</span>
+            <span class="glass-chip">Supabase</span>
+            <span class="glass-chip">React Three Fiber</span>
+          </div>
+        </a>
+
+        <!-- Project 2: virat-kirana-biller -->
+        <a class="glass-card project-card" data-spotlight
+           href="https://github.com/JainVineetZ/inventory-billing-pwa"
+           target="_blank" rel="noopener noreferrer">
+          <div class="card-top">
+            <div class="icon-tile icon-violet" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3.5" y="3.5" width="6.5" height="6.5" rx="1.4" />
+                <rect x="14" y="3.5" width="6.5" height="6.5" rx="1.4" />
+                <rect x="3.5" y="14" width="6.5" height="6.5" rx="1.4" />
+                <path d="M14 14 H17 V17 H14 Z M19 14 H20.5 V17 M14 19.5 H20.5" />
+              </svg>
+            </div>
+            <div class="card-top-right">
+              <span class="mini-pill">PWA</span>
+              <span class="arrow" aria-hidden="true">&#8599;</span>
+            </div>
+          </div>
+
+          <h3 class="card-title">virat-kirana-biller</h3>
+          <p class="card-desc">
+            Mobile-first inventory &amp; billing PWA with QR scanning and Bluetooth thermal receipt printing.
+          </p>
+
+          <div class="chip-row">
+            <span class="glass-chip">Supabase</span>
+            <span class="glass-chip">Vercel</span>
+            <span class="glass-chip">Google OAuth</span>
+            <span class="glass-chip">React</span>
+          </div>
+        </a>
+
+        <!-- Project 3: ML & AI Systems (Full-Width Bento Card) -->
+        <a class="glass-card project-card project-card-wide" data-spotlight
+           href="https://github.com/JainVineetZ?tab=repositories"
+           target="_blank" rel="noopener noreferrer">
+          <div class="wide-inner">
+            <div class="icon-tile icon-gemini" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="4" r="2.2" />
+                <circle cx="4.5" cy="12" r="2.2" />
+                <circle cx="19.5" cy="12" r="2.2" />
+                <circle cx="12" cy="20" r="2.2" />
+                <path d="M10.4 5.6 L6.1 10.4 M13.6 5.6 L17.9 10.4 M6.1 13.6 L10.4 18.4 M17.9 13.6 L13.6 18.4 M6.7 12 H17.3" />
+              </svg>
+            </div>
+
+            <div class="wide-body">
+              <div class="wide-header">
+                <div class="wide-title-group">
+                  <h3 class="card-title">ML &amp; AI Systems</h3>
+                  <span class="mini-pill accent-pill">Applied AI</span>
+                </div>
+                <span class="glass-pill explore-pill" data-spotlight>Explore repos &#8599;</span>
+              </div>
+
+              <p class="card-desc">
+                Deep learning &amp; ANN models for heart failure &amp; digit recognition, plus full-stack apps powered by the Gemini API.
+              </p>
+              <p class="card-subdesc">
+                Includes LungSight &middot; AutoSense &middot; MemoryCompanion &middot; ParkPulse &middot; StressSense-AI &middot; AI-EcommerceAnalytics
+              </p>
+
+              <div class="chip-row">
+                <span class="glass-chip">Python</span>
+                <span class="glass-chip">PyTorch</span>
+                <span class="glass-chip">TensorFlow</span>
+                <span class="glass-chip">ANN</span>
+                <span class="glass-chip">Gemini API</span>
+                <span class="glass-chip">Computer Vision</span>
+                <span class="glass-chip">SQL &amp; Analytics</span>
+              </div>
+            </div>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- Tech Stack Section -->
+    <section class="glass-card stack-card" data-spotlight aria-labelledby="stack-heading">
+      <div class="eyebrow">
+        <span class="eyebrow-dot eyebrow-dot-violet" aria-hidden="true"></span>
+        <h2 id="stack-heading" class="eyebrow-title">TECH STACK</h2>
+      </div>
+
+      <div class="stack-groups">
+        <div class="stack-row">
+          <span class="stack-category">Languages</span>
+          <div class="pill-group">
+            <span class="glass-pill stack-pill" data-spotlight>Python</span>
+            <span class="glass-pill stack-pill" data-spotlight>TypeScript</span>
+            <span class="glass-pill stack-pill" data-spotlight>JavaScript</span>
+            <span class="glass-pill stack-pill" data-spotlight>SQL</span>
+            <span class="glass-pill stack-pill" data-spotlight>Java</span>
+            <span class="glass-pill stack-pill" data-spotlight>Kotlin</span>
+          </div>
+        </div>
+
+        <div class="stack-row">
+          <span class="stack-category">Full-Stack &amp; Cloud</span>
+          <div class="pill-group">
+            <span class="glass-pill stack-pill" data-spotlight>Next.js</span>
+            <span class="glass-pill stack-pill" data-spotlight>React</span>
+            <span class="glass-pill stack-pill" data-spotlight>Expo</span>
+            <span class="glass-pill stack-pill" data-spotlight>Tailwind CSS</span>
+            <span class="glass-pill stack-pill" data-spotlight>Supabase</span>
+            <span class="glass-pill stack-pill" data-spotlight>FastAPI</span>
+            <span class="glass-pill stack-pill" data-spotlight>Vercel</span>
+          </div>
+        </div>
+
+        <div class="stack-row">
+          <span class="stack-category">AI / ML &amp; Data</span>
+          <div class="pill-group">
+            <span class="glass-pill stack-pill" data-spotlight>PyTorch</span>
+            <span class="glass-pill stack-pill" data-spotlight>TensorFlow</span>
+            <span class="glass-pill stack-pill" data-spotlight>scikit-learn</span>
+            <span class="glass-pill stack-pill" data-spotlight>Pandas</span>
+            <span class="glass-pill stack-pill" data-spotlight>NumPy</span>
+            <span class="glass-pill stack-pill" data-spotlight>Power BI</span>
+            <span class="glass-pill stack-pill" data-spotlight>Gemini API</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer Glass Pills -->
+    <footer class="footer-bar">
+      <div class="footer-links">
+        <a class="glass-pill footer-btn" data-spotlight href="https://github.com/JainVineetZ" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true">
+            <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.02 1.75 2.68 1.25 3.34.95.1-.74.4-1.25.72-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11.02 11.02 0 0 1 5.77 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.58.23 2.75.11 3.04.74.81 1.18 1.83 1.18 3.09 0 4.42-2.69 5.4-5.25 5.68.41.35.78 1.05.78 2.12 0 1.53-.01 2.76-.01 3.14 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z" />
+          </svg>
+          <span>GitHub</span>
+        </a>
+
+        <a class="glass-pill footer-btn" data-spotlight href="https://linkedin.com/in/your-linkedin-handle" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true">
+            <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+          </svg>
+          <span>LinkedIn</span>
+        </a>
+
+        <a class="glass-pill footer-btn" data-spotlight href="mailto:your-email@example.com">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="5" width="18" height="14" rx="2.5" />
+            <path d="m3.5 6.5 8.5 6.5 8.5-6.5" />
+          </svg>
+          <span>Email</span>
+        </a>
+      </div>
+
+      <p class="footer-note">Crafted in Obsidian Dark &middot; Move cursor for Gemini glow &#10022;</p>
+    </footer>
+  </main>
+
+  <!-- Layer 2: Live Gemini Sparkle Trail (z-index: 50, always visible everywhere) -->
+  <div id="sparkle-layer" aria-hidden="true"></div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
